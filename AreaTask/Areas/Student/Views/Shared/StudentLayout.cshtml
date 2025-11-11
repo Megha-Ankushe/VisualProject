@@ -1,0 +1,25 @@
+﻿
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-3">
+                <h4>Student Section</h4>
+                    <ul class="list-group">
+                        <li class="list-group-item"><a href="/Student/Dashboard/Index">Dashboard</a></li>
+                         <li class="list-group-item"><a href="/Student/Leaves/Index">Leaves</a></li>
+                           <li class="list-group-item"><a href="/Student/Exam/Index">Exam</a></li>
+                          <li class="list-group-item"><a href="/Student/Lecture/Index">Lecture</a></li>
+                    </ul>
+            </div>
+            <div class="col-md-9">
+                @RenderBody()
+            </div>
+        </div>
+    </div>

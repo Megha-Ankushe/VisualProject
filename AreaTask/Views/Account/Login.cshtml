@@ -1,0 +1,46 @@
+﻿@model LoginModel
+@{
+    ViewData["Title"] = "Login";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div calss="row">
+    <div class="col-md-4">
+    </div>
+    <div class="col-md-4">
+        @using (Html.BeginForm())
+        {
+            <div class="card">
+                <div class="card-header">
+                    <h4>
+                        Login Form
+                    </h4>
+                </div>
+
+                <div class="card-body">
+                    <div class="mb-3">
+                        <label>Role:</label>
+                        @Html.TextBoxFor(e => e.RoleName, new { @class = "form-control" })
+                    </div>
+
+                    <div class="mb-3">
+                        <label>User Name</label>
+                        @Html.TextBoxFor(e => e.userName, new { @class = "form-control" })
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Password:</label>
+                        @Html.PasswordFor(e => e.Password, new { @class = "form-control" })
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <input type="submit" value="Login" class="btn btn-primary" />
+                    <input type="reset" value="Reset" class="btn btn-danger" />
+                </div>
+            </div>
+            <p style="color:red">@ViewBag.msg</p>
+        }
+    </div>
+</div>
+

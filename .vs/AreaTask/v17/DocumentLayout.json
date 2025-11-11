@@ -1,0 +1,272 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\Downloads\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\areas\\teacher\\views\\newfolder\\_teacherlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\areas\\teacher\\views\\newfolder\\_teacherlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\areas\\student\\views\\shared\\studentlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\areas\\student\\views\\shared\\studentlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\areas\\student\\controllers\\lecturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\areas\\student\\controllers\\lecturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\areas\\student\\controllers\\leavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\areas\\student\\controllers\\leavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\areas\\student\\controllers\\examcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\areas\\student\\controllers\\examcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\areas\\student\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\areas\\student\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\areas\\teacher\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\areas\\teacher\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\areas\\teacher\\controllers\\leavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\areas\\teacher\\controllers\\leavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|c:\\users\\admin\\desktop\\new folder (3)\\areatask\\areatask\\areatask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9DC3B845-4B61-4FB5-87F4-2A5A82EE63E9}|AreaTask\\AreaTask.csproj|solutionrelative:areatask\\areatask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\AccountController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\AccountController.cs",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\AccountController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T06:43:11.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Views\\Shared\\StudentLayout.cshtml",
+              "RelativeDocumentMoniker": "AreaTask\\Areas\\Student\\Views\\Shared\\StudentLayout.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Views\\Shared\\StudentLayout.cshtml",
+              "RelativeToolTip": "AreaTask\\Areas\\Student\\Views\\Shared\\StudentLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAIKdIZwBEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T06:33:33.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AreaTask\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AreaTask\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T06:26:25.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LectureController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Controllers\\LectureController.cs",
+              "RelativeDocumentMoniker": "AreaTask\\Areas\\Student\\Controllers\\LectureController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Controllers\\LectureController.cs",
+              "RelativeToolTip": "AreaTask\\Areas\\Student\\Controllers\\LectureController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T04:31:17.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Program.cs",
+              "RelativeDocumentMoniker": "AreaTask\\Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Program.cs",
+              "RelativeToolTip": "AreaTask\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAIDC+hQowB8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T03:43:48.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_TeacherLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Teacher\\Views\\NewFolder\\_TeacherLayout.cshtml",
+              "RelativeDocumentMoniker": "AreaTask\\Areas\\Teacher\\Views\\NewFolder\\_TeacherLayout.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Teacher\\Views\\NewFolder\\_TeacherLayout.cshtml",
+              "RelativeToolTip": "AreaTask\\Areas\\Teacher\\Views\\NewFolder\\_TeacherLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T04:34:24.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "AreaTask\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "AreaTask\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T06:27:19.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AreaTask\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AreaTask\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T06:30:06.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LeavesController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Controllers\\LeavesController.cs",
+              "RelativeDocumentMoniker": "AreaTask\\Areas\\Student\\Controllers\\LeavesController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Controllers\\LeavesController.cs",
+              "RelativeToolTip": "AreaTask\\Areas\\Student\\Controllers\\LeavesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T04:32:03.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExamController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Controllers\\ExamController.cs",
+              "RelativeDocumentMoniker": "AreaTask\\Areas\\Student\\Controllers\\ExamController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Controllers\\ExamController.cs",
+              "RelativeToolTip": "AreaTask\\Areas\\Student\\Controllers\\ExamController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T04:30:59.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "AreaTask\\Areas\\Student\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Student\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "AreaTask\\Areas\\Student\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T06:10:09.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Teacher\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "AreaTask\\Areas\\Teacher\\Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Teacher\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "AreaTask\\Areas\\Teacher\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T03:39:41.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LeavesController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Teacher\\Controllers\\LeavesController.cs",
+              "RelativeDocumentMoniker": "AreaTask\\Areas\\Teacher\\Controllers\\LeavesController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\Areas\\Teacher\\Controllers\\LeavesController.cs",
+              "RelativeToolTip": "AreaTask\\Areas\\Teacher\\Controllers\\LeavesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T04:30:19.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AreaTask.csproj",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\AreaTask.csproj",
+              "RelativeDocumentMoniker": "AreaTask\\AreaTask.csproj",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\AreaTask.csproj",
+              "RelativeToolTip": "AreaTask\\AreaTask.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-27T03:37:07.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "AreaTask\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\New folder (3)\\AreaTask\\AreaTask\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "AreaTask\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-06-27T03:37:03.053Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
